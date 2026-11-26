@@ -1,0 +1,20 @@
+# Never commit extracted game audio, generated libraries or game archives.
+GLaDOS/
+portal/
+aperture_ai/
+turret_floor/
+music/
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.vpk
+*.xwv
+*.zip
+*.7z
+*.rar
+.venv/
+__pycache__/
+*.py[cod]
+*.before-*.txt
+*.txt.tmp
