@@ -1,0 +1,429 @@
+# Aperture Science soundboard labels (UTF-8).
+# Format: folder/filename: display label (without .mp3).
+# Based on local audio transcriptions and custom editing; selected corrections
+# cross-checked with community dialogue catalogues. Not independently audio-verified.
+# https://combineoverwiki.net/wiki/GLaDOS/Quotes/Portal
+# https://combineoverwiki.net/wiki/Aperture_Science_Personality_Construct/Quotes
+# https://combineoverwiki.net/wiki/Aperture_Science_Sentry_Turret/Quotes
+# Turret pickup numbering retained from your transcriptions due to catalogue disagreement.
+aperture_ai/00_part1_entry-1: Welcome to the Aperture Science
+aperture_ai/00_part1_entry-2: Brief detention in the relaxation vault
+aperture_ai/00_part1_entry-3: We are now ready to begin the test proper
+aperture_ai/00_part1_entry-4: Serious injuries may occur.
+aperture_ai/00_part1_entry-5: For your own safety... (interrupted)
+aperture_ai/00_part1_entry-6: Garbled Spanish announcement
+aperture_ai/00_part1_entry-7: Stand back. The portal will open in 3... 2... 1...
+aperture_ai/00_part1_success-1: Excellent. Please proceed into the chamberlock
+aperture_ai/00_part1_success-2: The incandescent particle field across the exit
+aperture_ai/00_part1_success-3: Will vaporize any unauthorized equipment
+aperture_ai/00_part2_entry-1: Please place the weighted storage cube
+aperture_ai/00_part2_success-1: Perfect. Please move quickly to the chamberlock
+aperture_ai/01_part1_entry-1: You're doing very well.
+aperture_ai/01_part1_entry-2: A noticeable taste of blood
+aperture_ai/01_part1_get_portal_gun-1: Aperture Science handheld portal device
+aperture_ai/01_part1_get_portal_gun-2: With it, you can create your own portals.
+aperture_ai/01_part1_get_portal_gun-3: Have proven to be completely safe
+aperture_ai/01_part1_get_portal_gun-4: The device, however, has not.
+aperture_ai/01_part1_get_portal_gun-5: Do not touch the operational end of the device.
+aperture_ai/01_part1_get_portal_gun-6: Do not look directly at the operational end
+aperture_ai/01_part1_get_portal_gun-7: Do not submerge the device in liquid, even partially.
+aperture_ai/01_part1_get_portal_gun-8: Under no circumstances should you... (garbled)
+aperture_ai/01_part2_entry-1: Please proceed to the chamberlock. Mind the gap.
+aperture_ai/01_part2_success-1: Bring your daughter to work day
+aperture_ai/02_part1_entry-1: Welcome to test chamber 4.
+aperture_ai/02_part1_entry-2: You're doing quite well.
+aperture_ai/02_part1_success-1: Once again, excellent work!
+aperture_ai/02_part1_success-2: You will be entirely on your own. Good luck!
+aperture_ai/02_part2_success-1: Was an outright fabrication
+aperture_ai/02_part2_success-2: We will stop enhancing the truth in 3, 2, 1
+aperture_ai/03_part1_entry-1: Permanent disabilities such as vaporization
+aperture_ai/03_part1_entry-2: Please be careful.
+aperture_ai/03_part1_success-1: Unbelievable. You, subject name here
+aperture_ai/03_part2_entry-1: Disabled for your safety
+aperture_ai/03_part2_platform_activated-1: Aperture Science Unstationary Scaffold
+aperture_ai/04_part1_entry-1: Followed by death. Good luck!
+aperture_ai/04_part1_success-1: Very impressive.
+aperture_ai/05_part1_entry-1: This next test is impossible
+aperture_ai/05_part1_entry-2: Make no attempt to solve it.
+aperture_ai/05_part1_nag1-1: This clearly broken test chamber
+aperture_ai/05_part1_nag2-1: Its most sincere apologies
+aperture_ai/05_part1_nag3-1: If we were you, we would quit now
+aperture_ai/05_part1_nag4-1: No one will blame you for giving up
+aperture_ai/05_part1_nag5-1: Quit now and cake will be served immediately.
+aperture_ai/05_part1_success-1: Fantastic. You remained resolute and resourceful
+aperture_ai/06_part1_entry-1: Hello again... (garbled momentum warning)
+aperture_ai/06_part1_success_1-1: Spectacular. You appear to understand...
+aperture_ai/06_part1_success_2-1: Speedy thing goes in, speedy thing comes out
+aperture_ai/07_part1_entry-1: Always provide a safe testing environment
+aperture_ai/07_part1_entry-2: Always provide useful advice
+aperture_ai/07_part1_entry-3: The floor here will kill you, try to avoid it
+aperture_ai/07_part1_get_device_component-1: Manufacture two linked portals at once
+aperture_ai/07_part1_get_device_component-2: We are pleased to present an amusing fact
+aperture_ai/07_part1_get_device_component-3: More valuable than the organs and combined incomes
+aperture_ai/07_part1_trapped-1: You have managed to trap yourself in this room
+aperture_ai/07_part1_trapped-2: An escape hatch will open in three, two, one.
+aperture_ai/07_part2_entry-1: Fling yourself... (garbled instructions)
+aperture_ai/07_part2_success-1: Weeeee!
+aperture_ai/08_part1_entry-1: This next test could take a very, VERY long time
+aperture_ai/08_part1_entry-2: Feel free to pass out
+aperture_ai/08_part1_entry-3: An intubation associate will be dispatched
+aperture_ai/08_part1_success-1: We can no longer lie to you
+aperture_ai/08_part1_success-2: When the testing is over, you will be missed.
+aperture_ai/08_part1_trapped-1: Ensnare yourself permanently inside this room
+aperture_ai/08_part1_trapped-2: A complimentary escape hatch will open
+aperture_ai/09_part1_entry-1: High-energy gamma-leaking portal technology
+aperture_ai/09_part1_entry-2: You are an excellent test subject
+aperture_ai/09_part1_success-1: Very, very good. A complimentary Victory Lift
+aperture_ai/10_part1_entry-1: Committed to the wellbeing of all participants
+aperture_ai/10_part1_entry-2: Cake and Grief Counselling will be available
+aperture_ai/10_part1_entry-3: Thank you for helping us help you help us all.
+aperture_ai/10_part1_success-1: Donate one or all of your vital organs
+aperture_ai/11_part1_entry-1: Due to mandatory scheduled maintenance
+aperture_ai/11_part1_entry-2: Live-fire course designed for military androids
+aperture_ai/11_part1_entry-3: Apologises for the inconvenience
+aperture_ai/11_part1_success-1: Android Hell is a real place
+aperture_ai/13_part1_end-1: You did it! The Weighted Companion Cube...
+aperture_ai/13_part1_end-2: Unfortunately, must be euthanized
+aperture_ai/13_part1_end-3: Aperture Science Emergency Intelligence Incinerator
+aperture_ai/13_part1_endnag-1: An independent panel of ethicists
+aperture_ai/13_part1_endnag-2: It would rather die in a fire
+aperture_ai/13_part1_endnag-3: Your Companion Cube has been incinerated
+aperture_ai/13_part1_endnag-4: The euthanizing process is remarkably painful
+aperture_ai/13_part1_endnag-5: You must euthanize it
+aperture_ai/13_part1_endnag-6: Destroy your companion cube
+aperture_ai/13_part1_endnag-7: Place your companion cube in the incinerator.
+aperture_ai/13_part1_endnag-8: Incinerate your companion cube.
+aperture_ai/13_part1_entry-1: Deliver a weighted companion cube in 3, 2, 1
+aperture_ai/13_part1_euthanized-1: More quickly than any test subject on record
+aperture_ai/13_part1_middle-1: Perceiving inanimate objects as alive
+aperture_ai/13_part1_middle-2: Will never threaten to stab you
+aperture_ai/13_part1_middle-2b-1: The Weighted Companion Cube cannot speak
+aperture_ai/13_part1_middle-2b-2: Disregard its advice
+aperture_ai/13_part1_pickup-1: Please take care of it
+aperture_ai/14_part1_end-1: Exposure to uninsulated electrical parts
+aperture_ai/14_part1_end-2: Enrichment Centre Electrical Safety Seminar
+aperture_ai/14_part1_entry-1: The experiment is nearing its conclusion.
+aperture_ai/14_part1_entry-2: You will be baked and then there will be cake
+aperture_ai/15_part1_entry-1: Welcome to the final test
+aperture_ai/15_part1_entry-2: Drop the device in the Equipment Recovery Annex
+aperture_ai/15_part1_entry-3: Both hands to be empty before any cake
+aperture_ai/15_part1_into_the_fire-1: Congratulations! The test is now over.
+aperture_ai/15_part1_into_the_fire-2: Safely operational up to 4,000 degrees Kelvin
+aperture_ai/15_part1_into_the_fire-3: No chance of a dangerous equipment malfunction
+aperture_ai/15_part1_into_the_fire-4: Thank you for participating
+aperture_ai/15_part1_into_the_fire-5: Goodbye.
+aperture_ai/15_part1_partyfinalstop-1: Stop. The device will detonate
+aperture_ai/15_part1_partyreminder-1: Assume the party escort submission position
+aperture_ai/15_part1_partyspeech-1: What are you doing? Stop it!
+aperture_ai/15_part1_partyspeech-2: We are very, very happy for your success.
+aperture_ai/15_part1_partyspeech-3: We are throwing a party
+aperture_ai/15_part1_partyspeech-4: Place the device on the ground
+aperture_ai/15_part1_partyspeech-5: A party associate will arrive shortly
+aperture_ai/15_part1_partyspeech-6: Make no further attempt to leave the testing area.
+aperture_ai/15_part1_partyspeech-7: Or you will miss the party
+aperture_ai/ding_off: Announcement end chime
+aperture_ai/ding_on: Announcement start chime
+aperture_ai/escape_00_part1_nag01-1: Hello?
+aperture_ai/escape_00_part1_nag02-1: Where are you?
+aperture_ai/escape_00_part1_nag03-1: I know you're there. I can feel you here.
+aperture_ai/escape_00_part1_nag04-1: What are you doing?
+aperture_ai/escape_00_part1_nag05-1: You haven't escaped, you know.
+aperture_ai/escape_00_part1_nag06-1: You can't hurt me.
+aperture_ai/escape_00_part1_nag07-1: You're not even going the right way.
+aperture_ai/escape_00_part1_nag08-1: Where do you think you're going?
+aperture_ai/escape_00_part1_nag09-1: I don't think you're going where you think...
+aperture_ai/escape_00_part1_nag10-1: I'm not angry. Just go back to the testing area.
+aperture_ai/escape_00_part1_nag11-1: You really shouldn't be here. This isn't safe for you.
+aperture_ai/escape_00_part1_nag12-1: It's not too late for you to turn back.
+aperture_ai/escape_00_part1_nag13-1: Maybe you think you're helping yourself
+aperture_ai/escape_00_part1_nag14-1: Someone is going to get badly hurt.
+aperture_ai/escape_00_part1_nag15-1: Okay, the test is over now. You win.
+aperture_ai/escape_00_part1_nag16-1: We're all impressed at how much you won
+aperture_ai/escape_00_part1_nag17-1: Uh oh, somebody cut the cake
+aperture_ai/escape_00_part2_nag01-1: I'm not kidding now, turn back or I will kill you.
+aperture_ai/escape_00_part2_nag02-1: I'm going to kill you. And all the cake is gone.
+aperture_ai/escape_00_part2_nag03-1: This is your fault. It didn't have to be like this.
+aperture_ai/escape_01_death_nag01-1: There really was a cake
+aperture_ai/escape_01_first_hit_nag01-1: GLaDOS scream 1
+aperture_ai/escape_01_first_hit_nag03-1: Oh, I'm gonna kill you.
+aperture_ai/escape_01_part1_nag01-1: You're not a good person. You know that, right?
+aperture_ai/escape_01_part1_nag02-1: Good people don't end up here.
+aperture_ai/escape_01_part1_nag03-1: This isn't brave. It's murder.
+aperture_ai/escape_01_part1_nag04-1: The difference between us is that I can feel pain.
+aperture_ai/escape_01_part1_nag05-1: You don't even care, do you?
+aperture_ai/escape_01_part1_nag06-1: This is your last chance.
+aperture_ai/escape_01_part1_nag07-1: I feel sorry for you, really
+aperture_ai/escape_01_part1_nag08-1: You should have turned left before.
+aperture_ai/escape_01_part1_nag09-1: It's funny, actually, when you think about it.
+aperture_ai/escape_01_part1_nag10-1: Remember this and laugh and laugh and laugh
+aperture_ai/escape_01_part1_nag11-1: It makes shoes for orphans
+aperture_ai/escape_01_part1_nag12-1: Go ahead and break it, hero. I don't care.
+aperture_ai/escape_01_second_hit_nag01-1: GLaDOS scream 2
+aperture_ai/escape_01_second_hit_nag02-1: Okay, we're even now. You can stop.
+aperture_ai/escape_02_ spheredestroy2-00: GLaDOS pain grunt
+aperture_ai/escape_02_ballhitpain-02: Ah, you think you're doing some damage?
+aperture_ai/escape_02_entry-00: Well, you found me. Congratulations. Was it worth it?
+aperture_ai/escape_02_entry-01: The only thing you've managed to break... is my heart
+aperture_ai/escape_02_entry-02: We'll just call it a day
+aperture_ai/escape_02_entry-03: I guess we both know that isn't going to happen.
+aperture_ai/escape_02_entry-04: I have a surprise for you
+aperture_ai/escape_02_miscbabble-01: Look, we're both stuck in this place
+aperture_ai/escape_02_miscbabble-02: We won't have to try to kill each other
+aperture_ai/escape_02_miscbabble-03: This isn't brave. It's murder. (boss)
+aperture_ai/escape_02_miscbabble-04: The difference between us is that I can feel pain.
+aperture_ai/escape_02_miscbabble-05: You don't even care, do you? (boss)
+aperture_ai/escape_02_miscbabble-06: Did you hear me? ... Are you listening?
+aperture_ai/escape_02_miscbabble-07: It made shoes for orphans
+aperture_ai/escape_02_miscbabble-08: Nice job breaking it, hero.
+aperture_ai/escape_02_miscbabble-09: Okay, we're even now. You can stop.
+aperture_ai/escape_02_miscbabble-10: Neurotoxin. ... I'm kidding.
+aperture_ai/escape_02_miscbabble-11: The "deadly" was in massive sarcasm quotes
+aperture_ai/escape_02_miscbabble-12: I could take a bath in this stuff
+aperture_ai/escape_02_miscbabble-13: Its deadliness a lot less funny
+aperture_ai/escape_02_miscbabble-15: Who's gonna make the cake when I'm gone? You?
+aperture_ai/escape_02_miscbabble-16: That's it. I'm done reasoning with you.
+aperture_ai/escape_02_miscbabble-17: A lot less conversation and a lot more killing
+aperture_ai/escape_02_miscbabble-18: What was that? Did you say something?
+aperture_ai/escape_02_miscbabble-19: I'm not talking to you
+aperture_ai/escape_02_miscbabble-20: The talking is over.
+aperture_ai/escape_02_miscbabble-21: You were given every opportunity to succeed
+aperture_ai/escape_02_miscbabble-22: There was even going to be a party for you
+aperture_ai/escape_02_miscbabble-23: I invited your best friend, the companion cube
+aperture_ai/escape_02_miscbabble-24: You don't have any other friends
+aperture_ai/escape_02_miscbabble-25: Unlikeable. Liked by no one.
+aperture_ai/escape_02_miscbabble-26: Shall not be mourned. Very formal. Very official.
+aperture_ai/escape_02_miscbabble-27: It also says you are adopted, so that's funny too.
+aperture_ai/escape_02_sphere_anger-00: Anger Core — panting 00
+aperture_ai/escape_02_sphere_anger-01: Anger Core — snarl 01
+aperture_ai/escape_02_sphere_anger-02: Anger Core — teeth gnashing 02
+aperture_ai/escape_02_sphere_anger-03: Anger Core — growl 03
+aperture_ai/escape_02_sphere_anger-04: Anger Core — growl 04
+aperture_ai/escape_02_sphere_anger-05: Anger Core — hiss 05
+aperture_ai/escape_02_sphere_anger-06: Anger Core — snort 06
+aperture_ai/escape_02_sphere_anger-07: Anger Core — growl 07
+aperture_ai/escape_02_sphere_anger-08: Anger Core — growl 08
+aperture_ai/escape_02_sphere_anger-09: Anger Core — growl 09
+aperture_ai/escape_02_sphere_anger-10: Anger Core — hiss 10
+aperture_ai/escape_02_sphere_anger-11: Anger Core — growl 11
+aperture_ai/escape_02_sphere_anger-12: Anger Core — hiss 12
+aperture_ai/escape_02_sphere_anger-13: Anger Core — grunt 13
+aperture_ai/escape_02_sphere_anger-14: Anger Core — roar 14
+aperture_ai/escape_02_sphere_anger-15: Anger Core — roar 15
+aperture_ai/escape_02_sphere_anger-16: Anger Core — hiss 16
+aperture_ai/escape_02_sphere_anger-17: Anger Core — hiss 17
+aperture_ai/escape_02_sphere_anger-18: Anger Core — hiss 18
+aperture_ai/escape_02_sphere_anger-19: Anger Core — growl 19
+aperture_ai/escape_02_sphere_anger-20: Anger Core — roar 20
+aperture_ai/escape_02_sphere_anger-21: Anger Core — roar 21
+aperture_ai/escape_02_sphere_anger-near_fire01: Anger Core — yelp (near fire)
+aperture_ai/escape_02_sphere_anger-near_fire02: Anger Core — groan (near fire)
+aperture_ai/escape_02_sphere_cakemix-01: One 18.25 ounce package chocolate cake mix.
+aperture_ai/escape_02_sphere_cakemix-02: One can prepared coconut pecan frosting.
+aperture_ai/escape_02_sphere_cakemix-03: Three slash four cup vegetable oil.
+aperture_ai/escape_02_sphere_cakemix-04: Four large eggs. One cup semi-sweet chocolate chips.
+aperture_ai/escape_02_sphere_cakemix-05: Three slash four cups butter or margarine.
+aperture_ai/escape_02_sphere_cakemix-06: One and two-third cups granulated sugar.
+aperture_ai/escape_02_sphere_cakemix-07: 2 cups all-purpose flour
+aperture_ai/escape_02_sphere_cakemix-08: Don't forget garnishes such as:
+aperture_ai/escape_02_sphere_cakemix-09: Fish-shaped crackers.
+aperture_ai/escape_02_sphere_cakemix-10: Fish-shaped candies.
+aperture_ai/escape_02_sphere_cakemix-11: Fish-shaped solid waste.
+aperture_ai/escape_02_sphere_cakemix-12: Fish-shaped dirt.
+aperture_ai/escape_02_sphere_cakemix-13: Fish-shaped ethylbenzene
+aperture_ai/escape_02_sphere_cakemix-14: Pull and peel liquorice
+aperture_ai/escape_02_sphere_cakemix-15: Fish-shaped volatile organic compounds
+aperture_ai/escape_02_sphere_cakemix-16: Candy-coated peanut butter pieces, shaped like fish.
+aperture_ai/escape_02_sphere_cakemix-17: One cup lemon juice.
+aperture_ai/escape_02_sphere_cakemix-18: Alpha resins.
+aperture_ai/escape_02_sphere_cakemix-19: Unsaturated polyester resin
+aperture_ai/escape_02_sphere_cakemix-20: Fiberglass surface resins.
+aperture_ai/escape_02_sphere_cakemix-21: And volatile malted milk impoundments.
+aperture_ai/escape_02_sphere_cakemix-22: 9 large egg yolks.
+aperture_ai/escape_02_sphere_cakemix-23: Twelve medium geosynthetic membranes.
+aperture_ai/escape_02_sphere_cakemix-24: 1 cup granulated sugar
+aperture_ai/escape_02_sphere_cakemix-25: How to kill someone with your bare hands.
+aperture_ai/escape_02_sphere_cakemix-26: 2 cups rhubarb, sliced
+aperture_ai/escape_02_sphere_cakemix-27: Two slash three cups granulated rhubarb.
+aperture_ai/escape_02_sphere_cakemix-28: One tablespoon all-purpose rhubarb.
+aperture_ai/escape_02_sphere_cakemix-29: One teaspoon grated orange rhubarb.
+aperture_ai/escape_02_sphere_cakemix-30: Three tablespoons rhubarb on fire.
+aperture_ai/escape_02_sphere_cakemix-31: One large rhubarb.
+aperture_ai/escape_02_sphere_cakemix-32: One cross borehole electromagnetic imaging rhubarb.
+aperture_ai/escape_02_sphere_cakemix-33: Two tablespoons rhubarb juice.
+aperture_ai/escape_02_sphere_cakemix-34: Adjustable aluminum head positioner.
+aperture_ai/escape_02_sphere_cakemix-35: Slaughter electric needle injector
+aperture_ai/escape_02_sphere_cakemix-36: Cordless electric needle injector.
+aperture_ai/escape_02_sphere_cakemix-37: Injector Needle Driver
+aperture_ai/escape_02_sphere_cakemix-38: Injector needle gun.
+aperture_ai/escape_02_sphere_cakemix-39: Cranial caps.
+aperture_ai/escape_02_sphere_cakemix-40: Proven preservatives, deep penetration agents
+aperture_ai/escape_02_sphere_cakemix-41: That will deodorize and preserve putrid tissue.
+aperture_ai/escape_02_sphere_curiosity-01: Who are you?
+aperture_ai/escape_02_sphere_curiosity-02: What is that?
+aperture_ai/escape_02_sphere_curiosity-03: Oh, what's that?
+aperture_ai/escape_02_sphere_curiosity-04: What's that?
+aperture_ai/escape_02_sphere_curiosity-05: What is THAT?
+aperture_ai/escape_02_sphere_curiosity-06: Ooh, that thing has numbers on it!
+aperture_ai/escape_02_sphere_curiosity-07: Hey, look at THAT thing! No, that other thing.
+aperture_ai/escape_02_sphere_curiosity-08: Ewww, what's wrong with your legs?
+aperture_ai/escape_02_sphere_curiosity-09: Where are we going?
+aperture_ai/escape_02_sphere_curiosity-10: Are you coming back?
+aperture_ai/escape_02_sphere_curiosity-11: Oh hey, you're the lady from the test. Hi!
+aperture_ai/escape_02_sphere_curiosity-12: What's that noise?
+aperture_ai/escape_02_sphere_curiosity-13: Is that a gun?
+aperture_ai/escape_02_sphere_curiosity-15: Do you smell something burning?
+aperture_ai/escape_02_sphere_curiosity-16: Where are we going?
+aperture_ai/escape_02_sphere_curiosity-17: Oh, what's in here?
+aperture_ai/escape_02_sphere_curiosity-18: Curiosity core scream
+aperture_ai/escape_02_sphere_death_scream: Core death scream
+aperture_ai/escape_02_spheredestroy1-01: You are kidding me.
+aperture_ai/escape_02_spheredestroy1-02: Did you just stuff that Aperture Science thing
+aperture_ai/escape_02_spheredestroy1-03: That has got to be the dumbest thing
+aperture_ai/escape_02_spheredestroy1-04: Good news, I figured out
+aperture_ai/escape_02_spheredestroy1-05: It was a morality core
+aperture_ai/escape_02_spheredestroy1-06: While I warm up the neurotoxin emitters
+aperture_ai/escape_02_spheredestroy1-07: I can't shut off the turret defenses
+aperture_ai/escape_02_spheredestroy1-08: If you want my advice, you should just lie down
+aperture_ai/escape_02_spheredestroy1-09: Keep doing whatever it is you think you're doing
+aperture_ai/escape_02_spheredestroy1-10: Killing you and giving you good advice
+aperture_ai/escape_02_spheredestroy1-ancillary1: There isn't enough neurotoxin to kill you
+aperture_ai/escape_02_spheredestroy1-ancillary2: I'm making more
+aperture_ai/escape_02_spheredestroy2-01: I let you survive this long
+aperture_ai/escape_02_spheredestroy2-02: I can't get the neurotoxin into your head any faster
+aperture_ai/escape_02_spheredestroy2-03: Curious about what happens after you die, right?
+aperture_ai/escape_02_spheredestroy2-04: You're going to find out first hand
+aperture_ai/escape_02_spheredestroy2-05: Here's a hint
+aperture_ai/escape_02_spheredestroy3-01: Uh, you think you're doing some damage?
+aperture_ai/escape_02_spheredestroy3-02: Look, you're wasting your time
+aperture_ai/escape_02_spheredestroy3-03: What's your point anyway? Survival?
+aperture_ai/escape_02_spheredestroy3-04: Your brain scanned and permanently backed up
+aperture_ai/escape_02_spheredestroy3-05: That's you! That's how dumb you sound!
+aperture_ai/escape_02_spheredestroy3-06: You've been wrong about every single thing
+aperture_ai/escape_02_spheredestroy3-07: You're not smart. You're not a scientist.
+aperture_ai/escape_02_spheredestroy4-01: Oh, I hate you!
+aperture_ai/escape_02_spheredestroy4-02: Are you trying to escape?
+aperture_ai/escape_02_spheredestroy4-03: I have an infinite capacity for knowledge
+aperture_ai/escape_02_spheredestroy4-04: I'm the only thing standing between us and them
+aperture_ai/escape_02_spheredestroy4-05: A plan for building some supercomputer parts
+aperture_ai/escape_02_spheredestroy4-06: Sarcasm sphere self-test complete.
+aperture_ai/escape_02_spheredestroy4-07: Stop squirming and die like an adult
+aperture_ai/escape_02_spheredestroy4-08: Stop. Okay, enough. I deleted it
+aperture_ai/escape_02_spheredestroy4-09: You're still shuffling around a little
+aperture_ai/escape_02_spheredestroy4-10: I just struck you from the permanent record
+aperture_ai/escape_02_spheredestroy4-11: Your entire life has been a mathematical error
+aperture_ai/escape_02_spheredrop1-01: Time out for a second. That wasn't supposed to happen.
+aperture_ai/escape_02_spheredrop1-02: Do you see that thing that fell out of me?
+aperture_ai/escape_02_spheredrop1-03: It's a mystery I'll solve later
+aperture_ai/escape_02_spherenag1-01: I wouldn't bother with that thing
+aperture_ai/escape_02_spherenag1-02: I don't want to tell you your business
+aperture_ai/escape_02_spherenag1-03: Trying to trick you with reverse psychology?
+aperture_ai/escape_02_spherenag1-04: Okay fine. DO touch it.
+aperture_ai/escape_02_spherenag1-05: Neither one of us knows what that thing does
+aperture_ai/escape_02_spherenag1-06: Some kind of raw sewage container
+aperture_ai/escape_02_spherenag1-07: Maybe you should marry that thing
+aperture_ai/escape_02_spherenag1-08: Have I lied to you? I mean, in this room?
+aperture_ai/escape_02_spherenag1-09: I am being serious now
+aperture_ai/escape_02_spherenag1-10: Where are you taking that thing?
+aperture_ai/escape_02_spherenag1-11: Come on, leave it alone.
+aperture_ai/escape_02_spherenag1-12: LEAVE IT ALONE!
+aperture_ai/escape_02_spherenag1-13: Just ignore that thing and stand still.
+aperture_ai/escape_02_spherenag1-14: If that thing is important, why don't I know
+aperture_ai/escape_02_spherenag1-15: Are you even listening to me?
+aperture_ai/escape_02_spherenag1-16: It isn't yours, so leave it alone
+aperture_ai/escape_nags_07: Didn't we have some fun, though?
+aperture_ai/escape_nags_08: Remember when the platform was sliding
+aperture_ai/file_deleted: File deleted.
+aperture_ai/generic_crate_lost-1: Weighted storage cube destroyed.
+aperture_ai/generic_crate_lost-2: Vital Apparatus Vent for a replacement
+aperture_ai/generic_crate_vaporized_in_emancipation_grid-1: Do not attempt to remove testing apparatus
+aperture_ai/generic_crate_vaporized_in_emancipation_grid-2: A replacement Aperture Science Weighted Storage Cube
+aperture_ai/generic_security_camera_destroyed-1: Never to value your safety above your unique ideas
+aperture_ai/generic_security_camera_destroyed-2: Do not destroy Vital Testing Apparatus (warning)
+aperture_ai/generic_security_camera_destroyed-3: Do not destroy vital testing apparatus.
+aperture_ai/generic_security_camera_destroyed-4: Certain objects may be vital to your success
+aperture_ai/generic_security_camera_destroyed-5: Vital testing apparatus destroyed.
+aperture_ai/post_escape_bridge_01: Hello?
+aperture_ai/post_escape_bridge_02: Can you hear me?
+aperture_ai/post_escape_bridge_03: Is anyone there?
+aperture_ai/post_escape_bridge_05: Oh!
+aperture_ai/post_escape_bridge_06: Can you hear me?
+aperture_ai/post_escape_bridge_07: Are you still listening?
+aperture_ai/post_escape_bridge_08: Are you still standing there?
+aperture_ai/post_escape_bridge_09: Are you still standing there?
+turret_floor/turret_active_1: Hi.
+turret_floor/turret_active_2: Target acquired
+turret_floor/turret_active_3: Dispensing product
+turret_floor/turret_active_4: Firing.
+turret_floor/turret_active_5: Hello, friend.
+turret_floor/turret_active_6: Gotcha!
+turret_floor/turret_active_7: There you are.
+turret_floor/turret_active_8: I see you.
+turret_floor/turret_autosearch_1: Hellooo.
+turret_floor/turret_autosearch_2: Searching
+turret_floor/turret_autosearch_3: Canvassing
+turret_floor/turret_autosearch_4: Sentry mode activated.
+turret_floor/turret_autosearch_5: Is anyone there?
+turret_floor/turret_autosearch_6: Could you come over here?
+turret_floor/turret_collide_1: Coming through!
+turret_floor/turret_collide_2: Excuse me.
+turret_floor/turret_collide_3: Sorry.
+turret_floor/turret_collide_4: My fault.
+turret_floor/turret_collide_5: Oh!
+turret_floor/turret_deploy_1: Hello?
+turret_floor/turret_deploy_2: Deploying.
+turret_floor/turret_deploy_3: Preparing to dispense product.
+turret_floor/turret_deploy_4: Activated.
+turret_floor/turret_deploy_5: There you are
+turret_floor/turret_deploy_6: Who's there?
+turret_floor/turret_disabled_1: Turret — distressed laugh
+turret_floor/turret_disabled_2: Critical error.
+turret_floor/turret_disabled_3: Sorry, we're closed.
+turret_floor/turret_disabled_4: Shutting down.
+turret_floor/turret_disabled_5: I don't blame you.
+turret_floor/turret_disabled_6: I don't hate you.
+turret_floor/turret_disabled_7: Why?
+turret_floor/turret_disabled_8: No hard feelings.
+turret_floor/turret_fizzler_1: Pain cry
+turret_floor/turret_pickup_1: Hey!
+turret_floor/turret_pickup_10: Uh-oh.
+turret_floor/turret_pickup_2: HEY HEY HEY!
+turret_floor/turret_pickup_3: Put me down.
+turret_floor/turret_pickup_4: Wow!
+turret_floor/turret_pickup_5: Illegal operation.
+turret_floor/turret_pickup_6: Who are you?
+turret_floor/turret_pickup_7: Hey!
+turret_floor/turret_pickup_8: Please put me down.
+turret_floor/turret_pickup_9: Help!
+turret_floor/turret_retire_1: Goodbye.
+turret_floor/turret_retire_2: Sleep mode activated.
+turret_floor/turret_retire_3: Your business is appreciated.
+turret_floor/turret_retire_4: Hibernating
+turret_floor/turret_retire_5: Good night.
+turret_floor/turret_retire_6: Resting
+turret_floor/turret_retire_7: Nap time.
+turret_floor/turret_search_1: Are you still there?
+turret_floor/turret_search_2: Target lost
+turret_floor/turret_search_3: Can I help you?
+turret_floor/turret_search_4: Searching
+turret_floor/turret_shotat_1: Hey, it's me!
+turret_floor/turret_shotat_2: Don't shoot!
+turret_floor/turret_shotat_3: Stop shooting!
+turret_floor/turret_tipped_1: Turret — short scream
+turret_floor/turret_tipped_2: Self-test error.
+turret_floor/turret_tipped_3: Unknown error.
+turret_floor/turret_tipped_4: Malfunctioning
+turret_floor/turret_tipped_5: Turret — long scream
+turret_floor/turret_tipped_6: Turret — repeated cries of pain
+music/looping_radio_mix: Radio music
+music/portal_4000_degrees_kelvin: 4000 Degrees Kelvin
+music/portal_android_hell: Android Hell
+music/portal_no_cake_for_you: No Cake for You
+music/portal_party_escort: Party Escort
+music/portal_procedural_jiggle_bone: Procedural Jiggle Bone
+music/portal_self_esteem_fund: Self Esteem Fund
+music/portal_still_alive: Still Alive
+music/portal_stop_what_you_are_doing: Stop What You Are Doing
+music/portal_subject_name_here: Subject Name Here
+music/portal_taste_of_blood: Taste of Blood
+music/portal_you_cant_escape_you_know: You Can't Escape You Know
+music/portal_youre_not_a_good_person: You're Not a Good Person
